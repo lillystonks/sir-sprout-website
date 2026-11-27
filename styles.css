@@ -145,7 +145,7 @@ section { padding: 80px 0; }
 .ticks .ic svg { width: 22px; height: 22px; }
 .ticks strong { display: block; font-weight: 600; }
 .ticks span { color: var(--on-dark-muted); font-size: 1rem; }
-.phones-pair { display: flex; justify-content: center; gap: 16px; }
+.phones-pair { display: flex; justify-content: center; align-items: flex-start; gap: 16px; } /* each phone only as tall as its screen */
 .phones-pair .phone { max-width: 250px; }
 .phones-pair .phone:nth-child(2) { margin-top: 48px; }
 @media (max-width: 560px) { .phones-pair .phone { max-width: 46%; border-radius: 30px; padding: 6px; } .phones-pair .phone img { border-radius: 25px; } }
