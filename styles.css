@@ -159,6 +159,17 @@ section { padding: 80px 0; }
 }
 .bell-line svg { width: 20px; height: 20px; color: var(--lime); flex: none; }
 
+/* The phone on its side: the kitchen-timer view, centred under the hands-free list.
+   Corners follow the screen's own (about 12.5% of its short side). */
+.sideways { display: grid; justify-items: center; gap: 28px; margin-top: 64px; text-align: center; }
+@media (min-width: 900px) { .sideways { margin-top: 88px; } }
+.phone.wide { max-width: 760px; padding: 9px; border-radius: calc(5.75% + 9px) / calc(12.5% + 9px); }
+.phone.wide img { border-radius: 5.75% / 12.5%; }
+@media (max-width: 560px) { .phone.wide { padding: 6px; border-radius: calc(5.75% + 6px) / calc(12.5% + 6px); } }
+.sideways-text { max-width: 34em; }
+.sideways-text h3 { font-size: 1.5rem; font-weight: 700; }
+.sideways-text p { color: var(--on-dark-muted); margin-top: 8px; font-size: 1.05rem; }
+
 /* Feature cards */
 .cards { display: grid; gap: 16px; grid-template-columns: 1fr; }
 @media (min-width: 640px) { .cards { grid-template-columns: repeat(2, 1fr); } }
