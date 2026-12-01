@@ -20,7 +20,18 @@
   <link rel="canonical" href="https://sirsprout.com/">
   <link rel="icon" href="images/favicon.png?v=2">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=2">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <!-- langs:head -->
+  <link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/">
+  <link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/">
+  <link rel="alternate" hreflang="de" href="https://sirsprout.com/de/">
+  <link rel="alternate" hreflang="es" href="https://sirsprout.com/es/">
+  <link rel="alternate" hreflang="it" href="https://sirsprout.com/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/">
+  <link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/">
+  <link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://sirsprout.com/">
+  <!-- /langs:head -->
+  <link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -35,7 +46,7 @@
       <a href="#pro">Pricing</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="pill pill-lime pill-small" href="https://apps.apple.com/app/id6840341881">Get the app</a>
+    <!-- langs:menu --><details class="langs"><summary aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>EN</span></summary><div class="langs-list"><a href="/" hreflang="en-GB" lang="en-GB" aria-current="true">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a></div></details><!-- /langs:menu --><a class="pill pill-lime pill-small" href="https://apps.apple.com/app/id6840341881">Get the app</a>
   </div>
 
   <div class="wrap hero">
@@ -259,6 +270,8 @@
       <a href="#faq">FAQ</a>
     </nav>
   </div>
+<!-- langs:foot --><div class="wrap foot-langs"><nav aria-label="Languages"><a href="/" hreflang="en-GB" lang="en-GB" aria-current="true">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a></nav></div><!-- /langs:foot -->
 </footer>
+<!-- langs:hint --><script>(function(){var W={"fr": ["fr", "Cette page existe aussi en français.", "Afficher", "Fermer"], "de": ["de", "Diese Seite gibt es auch auf Deutsch.", "Anzeigen", "Schließen"], "es": ["es", "Esta página también está en español.", "Ver", "Cerrar"], "it": ["it", "Questa pagina è disponibile anche in italiano.", "Vedi", "Chiudi"], "pt": ["pt-br", "Esta página também está em português.", "Ver", "Fechar"], "nl": ["nl", "Deze pagina is er ook in het Nederlands.", "Bekijken", "Sluiten"], "ja": ["ja", "このページは日本語でもご覧いただけます。", "表示する", "閉じる"]},P="";try{if(localStorage.getItem("lang-hint"))return}catch(e){}var L=navigator.languages||[navigator.language||""];for(var i=0;i<L.length;i++){var c=(L[i]||"").toLowerCase().split("-")[0];if(c==="en")return;var w=W[c];if(w){var b=document.createElement("div");b.className="lang-hint";b.lang=c;var t=document.createElement("span");t.textContent=w[1];var a=document.createElement("a");a.href="/"+w[0]+"/"+P;a.textContent=w[2];var x=document.createElement("button");x.type="button";x.setAttribute("aria-label",w[3]);x.textContent="\u00d7";x.onclick=function(){b.remove();try{localStorage.setItem("lang-hint","1")}catch(e){}};b.append(t,a,x);document.body.prepend(b);return}}})();</script><!-- /langs:hint -->
 </body>
 </html>

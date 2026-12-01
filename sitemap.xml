@@ -1,8 +1,269 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sirsprout.com/</loc></url>
-  <url><loc>https://sirsprout.com/support.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://sirsprout.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/"/>
+  </url>
+  <url><loc>https://sirsprout.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/"/>
+  </url>
+  <url><loc>https://sirsprout.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/"/>
+  </url>
+  <url><loc>https://sirsprout.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/"/>
+  </url>
+  <url><loc>https://sirsprout.com/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/"/>
+  </url>
+  <url><loc>https://sirsprout.com/pt-br/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/"/>
+  </url>
+  <url><loc>https://sirsprout.com/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/"/>
+  </url>
+  <url><loc>https://sirsprout.com/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/"/>
+  </url>
+  <url><loc>https://sirsprout.com/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/support.html"/>
+  </url>
+  <url><loc>https://sirsprout.com/fr/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/support.html"/>
+  </url>
+  <url><loc>https://sirsprout.com/de/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/support.html"/>
+  </url>
+  <url><loc>https://sirsprout.com/es/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/support.html"/>
+  </url>
+  <url><loc>https://sirsprout.com/it/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/support.html"/>
+  </url>
+  <url><loc>https://sirsprout.com/pt-br/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/support.html"/>
+  </url>
+  <url><loc>https://sirsprout.com/nl/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/support.html"/>
+  </url>
+  <url><loc>https://sirsprout.com/ja/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/support.html"/>
+  </url>
+  <url><loc>https://sirsprout.com/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/privacy.html"/>
+  </url>
+  <url><loc>https://sirsprout.com/fr/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/privacy.html"/>
+  </url>
+  <url><loc>https://sirsprout.com/de/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/privacy.html"/>
+  </url>
+  <url><loc>https://sirsprout.com/es/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/privacy.html"/>
+  </url>
+  <url><loc>https://sirsprout.com/it/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/privacy.html"/>
+  </url>
+  <url><loc>https://sirsprout.com/pt-br/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/privacy.html"/>
+  </url>
+  <url><loc>https://sirsprout.com/nl/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/privacy.html"/>
+  </url>
+  <url><loc>https://sirsprout.com/ja/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sirsprout.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sirsprout.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sirsprout.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sirsprout.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://sirsprout.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sirsprout.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sirsprout.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sirsprout.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sirsprout.com/privacy.html"/>
+  </url>
   <url><loc>https://sirsprout.com/press.html</loc></url>
   <url><loc>https://sirsprout.com/christmas-dinner-timings.html</loc></url>
-  <url><loc>https://sirsprout.com/privacy.html</loc></url>
 </urlset>

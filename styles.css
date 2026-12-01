@@ -252,3 +252,56 @@ footer { background: var(--dark); color: var(--on-dark-muted); padding: 44px 0; 
 .doc p + p { margin-top: 12px; }
 .doc ul { padding-left: 22px; display: grid; gap: 8px; margin: 12px 0 0; }
 .doc .box { background: var(--card); border: 1px solid var(--card-border); border-radius: 18px; padding: 20px 22px; margin-top: 16px; }
+
+/* ── Languages ─────────────────────────────────────────────────── */
+/* The header's language menu (a globe and the language's code), the list along the footer, and
+   the bar offering a translated page (made by tools/translate-website.py). */
+.nav-links, .langs { margin-left: auto; }
+.brand { white-space: nowrap; flex-shrink: 0; }
+/* Not the FAQ's white cards (those style every details/summary). */
+.langs { position: relative; background: none; border: 0; border-radius: 0; padding: 0; }
+.langs summary {
+  display: flex; align-items: center; gap: 6px; list-style: none; cursor: pointer;
+  color: var(--on-dark-muted); font-weight: 600; font-size: 0.9rem; padding: 8px 6px; border-radius: 10px;
+  justify-content: flex-start;
+}
+.langs summary::-webkit-details-marker { display: none; }
+.langs summary::after, .langs[open] summary::after { content: none; }
+.langs summary:hover, .langs[open] summary { color: #fff; }
+.langs summary svg { width: 20px; height: 20px; }
+.langs-list {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; min-width: 170px;
+  background: var(--dark-soft); border: 1px solid #45434e; border-radius: 14px; padding: 6px;
+  display: grid; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+.langs-list a { color: #fff; text-decoration: none; padding: 9px 12px; border-radius: 9px; font-size: 0.98rem; }
+.langs-list a:hover { background: #45434e; }
+.langs-list a[aria-current] { color: var(--lime); }
+@media (max-width: 420px) { .nav { gap: 10px; } .langs summary span { display: none; } }
+.foot-langs { margin-top: 22px; padding-top: 18px; border-top: 1px solid #3b3a42; }
+.foot-langs nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.foot-langs a { color: var(--on-dark-muted); text-decoration: none; font-size: 0.92rem; }
+.foot-langs a:hover, .foot-langs a[aria-current] { color: var(--lime); }
+.lang-hint {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 14px;
+  background: var(--lime); color: var(--dark); padding: 10px 48px 10px 16px; font-size: 0.98rem; position: relative;
+}
+.lang-hint a { color: var(--dark); font-weight: 700; }
+.lang-hint button {
+  position: absolute; right: 10px; top: 50%; transform: translateY(-50%); border: 0; background: none;
+  font-size: 1.5rem; line-height: 1; cursor: pointer; color: var(--dark); padding: 4px 8px;
+}
+:lang(ja) { line-break: strict; }
+/* Long compound words (German, Dutch) break with a hyphen instead of pushing the page wider. */
+h1, h2, h3, .outfit b, .outfit small { overflow-wrap: break-word; }
+:lang(de), :lang(nl) { hyphens: auto; -webkit-hyphens: auto; }
+.wardrobe { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (min-width: 640px) { .wardrobe { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 980px) { .wardrobe { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+/* The narrowest phones (320 px): the header keeps the icon, the globe and the button; the name
+   is still the link's label for screen readers. */
+@media (max-width: 359px) {
+  .brand { font-size: 0; gap: 0; }
+  .nav .pill-small { padding: 9px 14px; font-size: 0.88rem; }
+  .langs summary { padding: 6px 2px; }
+}
